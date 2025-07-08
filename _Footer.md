@@ -1,0 +1,13 @@
+# ## ### _****1. 
+***
+****_> YES
+DEV M
+DEV
+LQNGUAGE
+ABDEL 
+END 
+IND
+FIND
+UNDERTUND
+240./45
+TANKS
